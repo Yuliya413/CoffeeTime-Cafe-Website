@@ -1,0 +1,35 @@
+.about-main {
+  padding-top: 40px;
+}
+
+.about-content {
+  max-width: 900px;
+  margin: 0 auto 60px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  padding: 30px;
+}
+
+.about-title {
+  font-size: 38px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.about-content p {
+  margin-bottom: 20px;
+}
+
+.signature {
+  margin-top: 30px;
+  font-weight: 600;
+  color: #d87d4a;
+  text-align: center;
+  font-size: 18px;
+}
+
+body:has(#theme-switch:checked) .about-content {
+  background: #1a140d;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+}
